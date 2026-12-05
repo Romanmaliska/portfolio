@@ -6,9 +6,6 @@ const nextConfig = {
   // use for docker
   output: 'standalone',
   reactCompiler: true,
-  experimental: {
-    viewTransition: true,
-  },
 };
 
 const withNextIntl = createNextIntlPlugin();

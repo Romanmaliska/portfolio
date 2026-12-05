@@ -18,7 +18,7 @@ type Props = {
 
 export default function EmailForm({ dialogRef }: Props) {
   const t = useTranslations('ContactPage');
-  const [error, setError] = useState<z.typeToFlattenedError<User> | null>(null);
+  const [error, setError] = useState<z.core.$ZodFlattenedError<User> | null>(null);
   const [formData, setFormData] = useState<User>({
     email: '',
     subject: '',
